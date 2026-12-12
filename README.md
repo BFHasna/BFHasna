@@ -2,7 +2,7 @@
 
 I'm a **BSc (Hons) Computer Science & Technology** undergraduate passionate about merging scientific thinking with clean software development.
 
-- 🌱 Currently exploring full-stack web development, mobile apps, and software engineering
+- 🌱 Currently exploring full-stack web development, mobile apps, and software development
 - 💻 Building practical web and mobile applications
 - 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/hasna-fathima-7b23b2313)
 
